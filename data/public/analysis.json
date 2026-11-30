@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T01:02:16+00:00",
- "median_views": 23,
+ "updated": "2026-11-30T01:47:34+00:00",
+ "median_views": 24,
  "comment_rate_pct": 0.065,
  "like_rate_pct": 0.41,
  "top": [
@@ -12,7 +12,7 @@
   {
    "id": "n1cThlKzYC8",
    "title": "Phượng cháy",
-   "views": 1664
+   "views": 1665
   },
   {
    "id": "Hp9AvO4kkbk",
@@ -95,12 +95,12 @@
   },
   {
    "topic": "Vật lí 10",
-   "videos": 45,
-   "avg_views": 120
+   "videos": 47,
+   "avg_views": 118
   },
   {
    "topic": "Vật lí 11",
-   "videos": 46,
+   "videos": 48,
    "avg_views": 88
   },
   {
@@ -111,17 +111,17 @@
   {
    "topic": "Vật lí 12",
    "videos": 26,
+   "avg_views": 36
+  },
+  {
+   "topic": "Ôn tập",
+   "videos": 11,
    "avg_views": 35
   },
   {
    "topic": "Thực hành",
    "videos": 14,
-   "avg_views": 31
-  },
-  {
-   "topic": "Ôn tập",
-   "videos": 7,
-   "avg_views": 17
+   "avg_views": 32
   }
  ],
  "weekdays": [
@@ -138,12 +138,12 @@
   {
    "day": "Thứ 5",
    "videos": 42,
-   "avg_views": 140
+   "avg_views": 141
   },
   {
    "day": "Chủ nhật",
-   "videos": 75,
-   "avg_views": 118
+   "videos": 79,
+   "avg_views": 116
   },
   {
    "day": "Thứ 2",
@@ -158,7 +158,7 @@
   {
    "day": "Thứ 4",
    "videos": 33,
-   "avg_views": 60
+   "avg_views": 62
   }
  ],
  "tips": [
