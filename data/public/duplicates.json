@@ -14,10 +14,10 @@
   "same_duration": true,
   "keep": "8vuIMfvGUgo",
   "keep_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "keep_views": 2,
+  "keep_views": 3,
   "review": "3Ytcj2r9Vjg",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 0
+  "review_views": 3
  },
  {
   "similarity": 1.0,
@@ -44,20 +44,20 @@
   "same_duration": false,
   "keep": "oFu1IaMIKbM",
   "keep_title": "Bài 4. vùng năng lượng của tinh thể chất rắn (3 tiết) | Vật lí 12",
-  "keep_views": 31,
+  "keep_views": 35,
   "review": "N_Yxmlpwzb0",
   "review_title": "Bài 4. vùng năng lượng của tinh thể chất rắn (3 tiết) | Vật lí 12",
-  "review_views": 17
+  "review_views": 19
  },
  {
   "similarity": 1.0,
   "same_duration": false,
   "keep": "wRX0i0UmOVU",
   "keep_title": "Bài 5. tia x (1 tiết) | Vật lí 12",
-  "keep_views": 66,
+  "keep_views": 67,
   "review": "SHyTUUytG90",
   "review_title": "Bài 5. tia x (1 tiết) | Vật lí 12",
-  "review_views": 38
+  "review_views": 39
  },
  {
   "similarity": 1.0,
@@ -1601,30 +1601,50 @@
  },
  {
   "similarity": 0.94,
+  "same_duration": false,
+  "keep": "TSpJASHsHsw",
+  "keep_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "keep_views": 138,
+  "review": "_ohqmN8nruM",
+  "review_title": "Vật lí 12: Ôn tập CK1 – Lớp 12 #Shorts",
+  "review_views": 1
+ },
+ {
+  "similarity": 0.94,
   "same_duration": true,
   "keep": "59bG-bscf2k",
   "keep_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
-  "keep_views": 429,
+  "keep_views": 683,
   "review": "AI9bXGdzBA8",
   "review_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
-  "review_views": 111
+  "review_views": 113
+ },
+ {
+  "similarity": 0.93,
+  "same_duration": false,
+  "keep": "0_pq_arBrtw",
+  "keep_title": "Ôn tập CK1 – Lớp 12 | Vật lí 12",
+  "keep_views": 6,
+  "review": "T5cuaMhptDU",
+  "review_title": "Ôn tập CK1 – Lớp 10 | Vật lí 10",
+  "review_views": 4
  },
  {
   "similarity": 0.93,
   "same_duration": false,
   "keep": "zNFYGm_sirQ",
   "keep_title": "Ôn tập TX2 – Lớp 10 | Vật lí 10",
-  "keep_views": 175,
+  "keep_views": 190,
   "review": "fuVAOPAmWtc",
   "review_title": "Ôn tập TX2 – Lớp 11 | Vật lí 11",
-  "review_views": 21
+  "review_views": 65
  },
  {
   "similarity": 0.93,
   "same_duration": false,
   "keep": "R8uMuAtc3vI",
   "keep_title": "Rửa cá làm chả",
-  "keep_views": 255,
+  "keep_views": 256,
   "review": "J7VLawyp1OI",
   "review_title": "Mua cá làm chả",
   "review_views": 117
@@ -1954,10 +1974,10 @@
   "same_duration": false,
   "keep": "6kdF7aeNVEI",
   "keep_title": "Bài 10. thực hành: đo tần số của sóng âm (2 tiết) | Vật lí 11",
-  "keep_views": 138,
+  "keep_views": 144,
   "review": "Qup4dw3FCDY",
   "review_title": "Bài 10. thực hành đo tần số của sóng âm (2 tiết) | Vật lí 11 Chương 2",
-  "review_views": 51
+  "review_views": 55
  },
  {
   "similarity": 0.92,
@@ -1967,7 +1987,7 @@
   "keep_views": 5,
   "review": "tPbvWbAseOI",
   "review_title": "Bài 1. dao động điều hòa (2 tiết) | Vật lí 11 Chương 1",
-  "review_views": 2
+  "review_views": 3
  },
  {
   "similarity": 0.92,
@@ -2331,6 +2351,16 @@
  },
  {
   "similarity": 0.91,
+  "same_duration": true,
+  "keep": "TSpJASHsHsw",
+  "keep_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "keep_views": 138,
+  "review": "AI9bXGdzBA8",
+  "review_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
+  "review_views": 113
+ },
+ {
+  "similarity": 0.91,
   "same_duration": false,
   "keep": "mwU0GpTEjGU",
   "keep_title": "Chuyên đề bài tập Vật lí 11: Sóng điện từ",
@@ -2344,10 +2374,10 @@
   "same_duration": false,
   "keep": "5suSeGROeFs",
   "keep_title": "Bài 11. thực hành: đo gia tốc rơi tự do (2 tiết) | Vật lí 10 Chương 2",
-  "keep_views": 54,
+  "keep_views": 55,
   "review": "W8w3BeG7JMo",
   "review_title": "Bài 11. thực hành: đo gia tốc rơi tự do (1 tiết) | Vật lí 10",
-  "review_views": 51
+  "review_views": 52
  },
  {
   "similarity": 0.9,
@@ -3232,6 +3262,26 @@
  {
   "similarity": 0.89,
   "same_duration": false,
+  "keep": "zNFYGm_sirQ",
+  "keep_title": "Ôn tập TX2 – Lớp 10 | Vật lí 10",
+  "keep_views": 190,
+  "review": "T5cuaMhptDU",
+  "review_title": "Ôn tập CK1 – Lớp 10 | Vật lí 10",
+  "review_views": 4
+ },
+ {
+  "similarity": 0.89,
+  "same_duration": false,
+  "keep": "cpeEEQNfAZc",
+  "keep_title": "Chuyên đề bài tập Vật lí 11: Năng lượng dao động điều hòa",
+  "keep_views": 5,
+  "review": "n8UWG8rre8U",
+  "review_title": "Chuyên đề bài tập Vật lí 11: Dao động điều hòa",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.89,
+  "same_duration": false,
   "keep": "yHUqdt8cfcA",
   "keep_title": "Bài 2: mô tả dao động điều hòa (2 tiết) | Vật lí 11 Chương 1",
   "keep_views": 5,
@@ -3587,7 +3637,7 @@
   "keep_views": 7,
   "review": "8vuIMfvGUgo",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 2
+  "review_views": 3
  },
  {
   "similarity": 0.88,
@@ -3597,7 +3647,7 @@
   "keep_views": 7,
   "review": "3Ytcj2r9Vjg",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 0
+  "review_views": 3
  },
  {
   "similarity": 0.88,
@@ -3607,7 +3657,7 @@
   "keep_views": 2,
   "review": "aUJRUtVNC9A",
   "review_title": "Chuyên đề bài tập Vật lí 10: Chuyển động ném ngang",
-  "review_views": 0
+  "review_views": 1
  },
  {
   "similarity": 0.88,
@@ -3617,7 +3667,7 @@
   "keep_views": 3,
   "review": "aUJRUtVNC9A",
   "review_title": "Chuyên đề bài tập Vật lí 10: Chuyển động ném ngang",
-  "review_views": 0
+  "review_views": 1
  },
  {
   "similarity": 0.88,
@@ -5427,7 +5477,7 @@
   "keep_views": 4,
   "review": "8vuIMfvGUgo",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 2
+  "review_views": 3
  },
  {
   "similarity": 0.86,
@@ -5437,14 +5487,14 @@
   "keep_views": 4,
   "review": "3Ytcj2r9Vjg",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 0
+  "review_views": 3
  },
  {
   "similarity": 0.86,
   "same_duration": false,
   "keep": "cpeEEQNfAZc",
   "keep_title": "Chuyên đề bài tập Vật lí 11: Năng lượng dao động điều hòa",
-  "keep_views": 4,
+  "keep_views": 5,
   "review": "lbYP_qYBAaI",
   "review_title": "Chuyên đề bài tập Vật lí 10: Năng lượng và Công cơ học",
   "review_views": 3
@@ -5454,7 +5504,7 @@
   "same_duration": false,
   "keep": "tPbvWbAseOI",
   "keep_title": "Bài 1. dao động điều hòa (2 tiết) | Vật lí 11 Chương 1",
-  "keep_views": 2,
+  "keep_views": 3,
   "review": "U6Gp0DnCmK0",
   "review_title": "Bài 4: bài tập về dao động điều hòa (1 tiết) | Vật lí 11 Chương 1",
   "review_views": 2
@@ -5622,9 +5672,39 @@
  {
   "similarity": 0.85,
   "same_duration": true,
+  "keep": "59bG-bscf2k",
+  "keep_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
+  "keep_views": 683,
+  "review": "TSpJASHsHsw",
+  "review_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "review_views": 138
+ },
+ {
+  "similarity": 0.85,
+  "same_duration": false,
+  "keep": "59bG-bscf2k",
+  "keep_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
+  "keep_views": 683,
+  "review": "_ohqmN8nruM",
+  "review_title": "Vật lí 12: Ôn tập CK1 – Lớp 12 #Shorts",
+  "review_views": 1
+ },
+ {
+  "similarity": 0.85,
+  "same_duration": false,
+  "keep": "AI9bXGdzBA8",
+  "keep_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
+  "keep_views": 113,
+  "review": "_ohqmN8nruM",
+  "review_title": "Vật lí 12: Ôn tập CK1 – Lớp 12 #Shorts",
+  "review_views": 1
+ },
+ {
+  "similarity": 0.85,
+  "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -8237,7 +8317,7 @@
   "keep_views": 5,
   "review": "8vuIMfvGUgo",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 2
+  "review_views": 3
  },
  {
   "similarity": 0.83,
@@ -8247,7 +8327,7 @@
   "keep_views": 5,
   "review": "3Ytcj2r9Vjg",
   "review_title": "Chuyên đề bài tập Vật lí 11: Tụ điện",
-  "review_views": 0
+  "review_views": 3
  },
  {
   "similarity": 0.83,
@@ -8264,17 +8344,17 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "W2inf-xW8k0",
   "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "review_views": 15
+  "review_views": 18
  },
  {
   "similarity": 0.81,
   "same_duration": true,
   "keep": "W2inf-xW8k0",
   "keep_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "keep_views": 15,
+  "keep_views": 18,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -8284,20 +8364,20 @@
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "W2inf-xW8k0",
   "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "review_views": 15
+  "review_views": 18
  },
  {
   "similarity": 0.81,
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "W2inf-xW8k0",
   "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "review_views": 15
+  "review_views": 18
  },
  {
   "similarity": 0.81,
@@ -8324,17 +8404,17 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "WNETKaHp27c",
   "review_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "review_views": 1202
+  "review_views": 1204
  },
  {
   "similarity": 0.79,
   "same_duration": true,
   "keep": "WNETKaHp27c",
   "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "keep_views": 1202,
+  "keep_views": 1204,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -8347,7 +8427,7 @@
   "keep_views": 2,
   "review": "NJVa72Ow4Nc",
   "review_title": "Chuyên đề bài tập Vật lí 10: Động lượng và Chuyển động tròn",
-  "review_views": 0
+  "review_views": 1
  },
  {
   "similarity": 0.79,
@@ -8357,7 +8437,7 @@
   "keep_views": 3,
   "review": "NJVa72Ow4Nc",
   "review_title": "Chuyên đề bài tập Vật lí 10: Động lượng và Chuyển động tròn",
-  "review_views": 0
+  "review_views": 1
  },
  {
   "similarity": 0.77,
@@ -8367,44 +8447,44 @@
   "keep_views": 26,
   "review": "W2inf-xW8k0",
   "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "review_views": 15
+  "review_views": 18
  },
  {
   "similarity": 0.77,
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.77,
   "same_duration": true,
   "keep": "WNETKaHp27c",
   "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "keep_views": 1202,
+  "keep_views": 1204,
   "review": "W2inf-xW8k0",
   "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "review_views": 15
+  "review_views": 18
  },
  {
   "similarity": 0.77,
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "SqnM0taPWnc",
   "review_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "review_views": 1211
+  "review_views": 1212
  },
  {
   "similarity": 0.76,
   "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
   "review": "OdBSUETR03I",
   "review_title": "Vật lí 12: Từ thông và Hiện tượng cảm ứng điện từ #Shorts",
   "review_views": 67
@@ -8444,19 +8524,19 @@
   "same_duration": true,
   "keep": "W2inf-xW8k0",
   "keep_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "keep_views": 15,
+  "keep_views": 18,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.76,
   "same_duration": true,
-  "keep": "DN9GJJPqGZk",
-  "keep_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
-  "keep_views": 15,
-  "review": "W2inf-xW8k0",
-  "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
+  "keep": "W2inf-xW8k0",
+  "keep_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
+  "keep_views": 18,
+  "review": "DN9GJJPqGZk",
+  "review_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
   "review_views": 15
  },
  {
@@ -8464,7 +8544,7 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "DN9GJJPqGZk",
   "review_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
   "review_views": 15
@@ -8474,7 +8554,7 @@
   "same_duration": true,
   "keep": "WNETKaHp27c",
   "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "keep_views": 1202,
+  "keep_views": 1204,
   "review": "DN9GJJPqGZk",
   "review_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
   "review_views": 15
@@ -8484,10 +8564,10 @@
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "WNETKaHp27c",
   "review_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "review_views": 1202
+  "review_views": 1204
  },
  {
   "similarity": 0.76,
@@ -8534,7 +8614,7 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -8544,10 +8624,10 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.74,
@@ -8564,7 +8644,7 @@
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "DN9GJJPqGZk",
   "review_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
   "review_views": 15
@@ -8594,7 +8674,7 @@
   "same_duration": true,
   "keep": "WNETKaHp27c",
   "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "keep_views": 1202,
+  "keep_views": 1204,
   "review": "VWu1EAHSpzI",
   "review_title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
   "review_views": 26
@@ -8604,10 +8684,20 @@
   "same_duration": true,
   "keep": "WNETKaHp27c",
   "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "keep_views": 1202,
+  "keep_views": 1204,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
+ },
+ {
+  "similarity": 0.72,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "nb6G6MwJbnc",
+  "review_title": "Vật lí 11: Tụ điện #Shorts",
+  "review_views": 9
  },
  {
   "similarity": 0.72,
@@ -8624,7 +8714,7 @@
   "same_duration": true,
   "keep": "wgZ887jzmvU",
   "keep_title": "Bài 13. Bài tập về khí lí tưởng (2 tiết) | Vật lí 12 Chương 2 Kết nối tri thức",
-  "keep_views": 11,
+  "keep_views": 13,
   "review": "5hkh0Q8lUvM",
   "review_title": "Bài 7. bài tập về vật lí nhiệt (2 tiết) | Vật lí 12 Chương 1",
   "review_views": 2
@@ -8644,7 +8734,7 @@
   "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
   "review": "klqSFhYmrmI",
   "review_title": "Vật lí 12: Máy phát điện và ứng dụng cảm ứng điện từ #Shorts",
   "review_views": 4
@@ -8657,17 +8747,17 @@
   "keep_views": 26,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.72,
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.71,
@@ -8694,7 +8784,7 @@
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "VWu1EAHSpzI",
   "review_title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
   "review_views": 26
@@ -8704,7 +8794,7 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "VWu1EAHSpzI",
   "review_title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
   "review_views": 26
@@ -8717,14 +8807,14 @@
   "keep_views": 15,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.71,
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "DN9GJJPqGZk",
   "review_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
   "review_views": 15
@@ -8742,6 +8832,16 @@
  {
   "similarity": 0.7,
   "same_duration": true,
+  "keep": "EocceTVZxwA",
+  "keep_title": "Vật lí 11: Dòng điện không đổi và Nguồn điện #Shorts",
+  "keep_views": 1282,
+  "review": "GKBWL2ha8Ag",
+  "review_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "review_views": 883
+ },
+ {
+  "similarity": 0.7,
+  "same_duration": true,
   "keep": "nb6G6MwJbnc",
   "keep_title": "Vật lí 11: Tụ điện #Shorts",
   "keep_views": 9,
@@ -8754,7 +8854,7 @@
   "same_duration": true,
   "keep": "F-_JVyYzcPU",
   "keep_title": "Vật lí 11: Lực tương tác giữa hai điện tích #Shorts",
-  "keep_views": 32,
+  "keep_views": 34,
   "review": "p7THgC-17_M",
   "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
   "review_views": 9
@@ -8764,7 +8864,7 @@
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "VWu1EAHSpzI",
   "review_title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
   "review_views": 26
@@ -8774,10 +8874,10 @@
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "SqnM0taPWnc",
   "review_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "review_views": 1211
+  "review_views": 1212
  },
  {
   "similarity": 0.7,
@@ -8812,9 +8912,29 @@
  {
   "similarity": 0.69,
   "same_duration": true,
+  "keep": "yIWv3e1eIfk",
+  "keep_title": "Chuyên đề bài tập Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực",
+  "keep_views": 3,
+  "review": "s04BVl_3y9M",
+  "review_title": "Chuyên đề bài tập Vật lí 12: Nội năng và Định luật I Nhiệt động lực học",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.69,
+  "same_duration": true,
+  "keep": "SqnM0taPWnc",
+  "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
+  "keep_views": 1212,
+  "review": "X3r4g3KkxIg",
+  "review_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "review_views": 237
+ },
+ {
+  "similarity": 0.69,
+  "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "i6hTory0cU8",
   "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
   "review_views": 1
@@ -8822,19 +8942,29 @@
  {
   "similarity": 0.68,
   "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "p7THgC-17_M",
+  "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
+  "review_views": 9
+ },
+ {
+  "similarity": 0.68,
+  "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
   "review": "cQaJVjPJCNs",
   "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "review_views": 3
+  "review_views": 4
  },
  {
   "similarity": 0.68,
   "same_duration": true,
   "keep": "TNr9Wl-Xyk8",
   "keep_title": "Chuyên đề bài tập Vật lí 11: Giao thoa sóng",
-  "keep_views": 7,
+  "keep_views": 9,
   "review": "gqxvDGdvfTc",
   "review_title": "Chuyên đề bài tập Vật lí 11: Điện trường và Điện trường đều",
   "review_views": 3
@@ -8844,10 +8974,90 @@
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "WNETKaHp27c",
   "review_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "review_views": 1202
+  "review_views": 1204
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "TSpJASHsHsw",
+  "keep_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "keep_views": 138,
+  "review": "RPWIViR_xP4",
+  "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
+  "review_views": 11
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "s04BVl_3y9M",
+  "keep_title": "Chuyên đề bài tập Vật lí 12: Nội năng và Định luật I Nhiệt động lực học",
+  "keep_views": 0,
+  "review": "hkzD4s74gXs",
+  "review_title": "Chuyên đề bài tập Vật lí 11: Thế năng điện và Điện thế",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "SysnQOcxWng",
+  "keep_title": "Chuyên đề bài tập Vật lí 11: Thế năng điện và Điện thế",
+  "keep_views": 2,
+  "review": "s04BVl_3y9M",
+  "review_title": "Chuyên đề bài tập Vật lí 12: Nội năng và Định luật I Nhiệt động lực học",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "VWu1EAHSpzI",
+  "keep_title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
+  "keep_views": 26,
+  "review": "JKsTZZkjgsE",
+  "review_title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
+  "review_views": 3
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "6KMjWqEYYu4",
+  "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
+  "keep_views": 389,
+  "review": "X3r4g3KkxIg",
+  "review_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "review_views": 237
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "i6hTory0cU8",
+  "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
+  "review_views": 1
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "RPWIViR_xP4",
+  "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
+  "review_views": 11
+ },
+ {
+  "similarity": 0.67,
+  "same_duration": true,
+  "keep": "GKBWL2ha8Ag",
+  "keep_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "keep_views": 883,
+  "review": "p7THgC-17_M",
+  "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
+  "review_views": 9
  },
  {
   "similarity": 0.67,
@@ -8862,9 +9072,39 @@
  {
   "similarity": 0.66,
   "same_duration": true,
+  "keep": "lbYP_qYBAaI",
+  "keep_title": "Chuyên đề bài tập Vật lí 10: Năng lượng và Công cơ học",
+  "keep_views": 3,
+  "review": "qIoF6IMND2k",
+  "review_title": "Chuyên đề bài tập Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.66,
+  "same_duration": true,
+  "keep": "JKsTZZkjgsE",
+  "keep_title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
+  "keep_views": 3,
+  "review": "i6hTory0cU8",
+  "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
+  "review_views": 1
+ },
+ {
+  "similarity": 0.66,
+  "same_duration": true,
+  "keep": "WNETKaHp27c",
+  "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
+  "keep_views": 1204,
+  "review": "GKBWL2ha8Ag",
+  "review_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "review_views": 883
+ },
+ {
+  "similarity": 0.66,
+  "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "i6hTory0cU8",
   "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
   "review_views": 1
@@ -8874,7 +9114,7 @@
   "same_duration": true,
   "keep": "F-_JVyYzcPU",
   "keep_title": "Vật lí 11: Lực tương tác giữa hai điện tích #Shorts",
-  "keep_views": 32,
+  "keep_views": 34,
   "review": "nb6G6MwJbnc",
   "review_title": "Vật lí 11: Tụ điện #Shorts",
   "review_views": 9
@@ -8882,9 +9122,69 @@
  {
   "similarity": 0.65,
   "same_duration": true,
+  "keep": "CAEe1oXravY",
+  "keep_title": "Vật lí 12: Nhiệt độ và các thang nhiệt độ #Shorts",
+  "keep_views": 917,
+  "review": "pRUTKpGDWlY",
+  "review_title": "Vật lí 12: Chất khí và các định luật chất khí #Shorts",
+  "review_views": 5
+ },
+ {
+  "similarity": 0.65,
+  "same_duration": true,
+  "keep": "HGZ34UwrmEc",
+  "keep_title": "Chuyên đề bài tập Vật lí 12: Cấu trúc của chất và sự chuyển thể",
+  "keep_views": 2,
+  "review": "LDRW9gEoGus",
+  "review_title": "Chuyên đề bài tập Vật lí 10: Moment lực và Cân bằng của vật rắn",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.65,
+  "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
+  "review": "AU9JRXBYtE8",
+  "review_title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
+  "review_views": 42
+ },
+ {
+  "similarity": 0.65,
+  "same_duration": true,
+  "keep": "AU9JRXBYtE8",
+  "keep_title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
+  "keep_views": 42,
+  "review": "p7THgC-17_M",
+  "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
+  "review_views": 9
+ },
+ {
+  "similarity": 0.65,
+  "same_duration": true,
+  "keep": "59bG-bscf2k",
+  "keep_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
+  "keep_views": 683,
+  "review": "X3r4g3KkxIg",
+  "review_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "review_views": 237
+ },
+ {
+  "similarity": 0.65,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "F-_JVyYzcPU",
+  "review_title": "Vật lí 11: Lực tương tác giữa hai điện tích #Shorts",
+  "review_views": 34
+ },
+ {
+  "similarity": 0.65,
+  "same_duration": true,
+  "keep": "6KMjWqEYYu4",
+  "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
+  "keep_views": 389,
   "review": "p7THgC-17_M",
   "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
   "review_views": 9
@@ -8897,34 +9197,84 @@
   "keep_views": 67,
   "review": "F-_JVyYzcPU",
   "review_title": "Vật lí 11: Lực tương tác giữa hai điện tích #Shorts",
-  "review_views": 32
+  "review_views": 34
  },
  {
   "similarity": 0.65,
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "kZvvynmxmY4",
   "review_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "review_views": 1212
+  "review_views": 1213
+ },
+ {
+  "similarity": 0.64,
+  "same_duration": true,
+  "keep": "hKnqYyLaodU",
+  "keep_title": "Vật lí 12: Bài 13. Bài tập về khí lí tưởng #Shorts",
+  "keep_views": 83,
+  "review": "_ohqmN8nruM",
+  "review_title": "Vật lí 12: Ôn tập CK1 – Lớp 12 #Shorts",
+  "review_views": 1
+ },
+ {
+  "similarity": 0.64,
+  "same_duration": true,
+  "keep": "VyiKTJ2bP_c",
+  "keep_title": "Chuyên đề bài tập Vật lí 11: Lực tương tác giữa hai điện tích",
+  "keep_views": 1,
+  "review": "wz6NA6kUIao",
+  "review_title": "Chuyên đề bài tập Vật lí 12: Nhiệt độ và các thang nhiệt độ",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.64,
+  "same_duration": true,
+  "keep": "LFW-xN5HH9g",
+  "keep_title": "Chuyên đề bài tập Vật lí 12: Điện từ trường và Sóng điện từ",
+  "keep_views": 1,
+  "review": "s04BVl_3y9M",
+  "review_title": "Chuyên đề bài tập Vật lí 12: Nội năng và Định luật I Nhiệt động lực học",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.64,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "sZd0Nr8Jxwg",
+  "review_title": "Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng #Shorts",
+  "review_views": 104
+ },
+ {
+  "similarity": 0.64,
+  "same_duration": true,
+  "keep": "GKBWL2ha8Ag",
+  "keep_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "keep_views": 883,
+  "review": "6KMjWqEYYu4",
+  "review_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
+  "review_views": 389
  },
  {
   "similarity": 0.64,
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "59bG-bscf2k",
   "review_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
-  "review_views": 429
+  "review_views": 683
  },
  {
   "similarity": 0.64,
   "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
   "review": "RPWIViR_xP4",
   "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
   "review_views": 11
@@ -8944,7 +9294,7 @@
   "same_duration": true,
   "keep": "EocceTVZxwA",
   "keep_title": "Vật lí 11: Dòng điện không đổi và Nguồn điện #Shorts",
-  "keep_views": 1280,
+  "keep_views": 1282,
   "review": "RPWIViR_xP4",
   "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
   "review_views": 11
@@ -8954,7 +9304,7 @@
   "same_duration": true,
   "keep": "W8w3BeG7JMo",
   "keep_title": "Bài 11. thực hành: đo gia tốc rơi tự do (1 tiết) | Vật lí 10",
-  "keep_views": 51,
+  "keep_views": 52,
   "review": "VkeWd9WG33Y",
   "review_title": "Bài 15&16. ôn tập và kiểm tra giữa học kì i (2 tiết) | Vật lí 10",
   "review_views": 5
@@ -8962,9 +9312,59 @@
  {
   "similarity": 0.63,
   "same_duration": true,
+  "keep": "ToMQ0pTVTb0",
+  "keep_title": "Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi #Shorts",
+  "keep_views": 45,
+  "review": "RPWIViR_xP4",
+  "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
+  "review_views": 11
+ },
+ {
+  "similarity": 0.63,
+  "same_duration": true,
+  "keep": "qIoF6IMND2k",
+  "keep_title": "Chuyên đề bài tập Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi",
+  "keep_views": 0,
+  "review": "afmMU5j2EDQ",
+  "review_title": "Chuyên đề bài tập Vật lí 12: Máy phát điện và ứng dụng cảm ứng điện từ",
+  "review_views": 0
+ },
+ {
+  "similarity": 0.63,
+  "same_duration": true,
+  "keep": "CAEe1oXravY",
+  "keep_title": "Vật lí 12: Nhiệt độ và các thang nhiệt độ #Shorts",
+  "keep_views": 917,
+  "review": "W1Vwz3GgvTs",
+  "review_title": "Vật lí 12: Vật lí hạt nhân #Shorts",
+  "review_views": 39
+ },
+ {
+  "similarity": 0.63,
+  "same_duration": true,
+  "keep": "cQaJVjPJCNs",
+  "keep_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
+  "keep_views": 4,
+  "review": "JKsTZZkjgsE",
+  "review_title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
+  "review_views": 3
+ },
+ {
+  "similarity": 0.63,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "cQaJVjPJCNs",
+  "review_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
+  "review_views": 4
+ },
+ {
+  "similarity": 0.63,
+  "same_duration": true,
   "keep": "FqfbxEtk-NQ",
   "keep_title": "Vật lí 11: Bài 12. Giao thoa sóng #Shorts",
-  "keep_views": 896,
+  "keep_views": 917,
   "review": "W1Vwz3GgvTs",
   "review_title": "Vật lí 12: Vật lí hạt nhân #Shorts",
   "review_views": 39
@@ -9014,7 +9414,7 @@
   "same_duration": true,
   "keep": "cQaJVjPJCNs",
   "keep_title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
-  "keep_views": 3,
+  "keep_views": 4,
   "review": "i6hTory0cU8",
   "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
   "review_views": 1
@@ -9024,7 +9424,7 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "p7THgC-17_M",
   "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
   "review_views": 9
@@ -9032,19 +9432,9 @@
  {
   "similarity": 0.62,
   "same_duration": true,
-  "keep": "59bG-bscf2k",
-  "keep_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
-  "keep_views": 429,
-  "review": "nb6G6MwJbnc",
-  "review_title": "Vật lí 11: Tụ điện #Shorts",
-  "review_views": 9
- },
- {
-  "similarity": 0.62,
-  "same_duration": true,
-  "keep": "AI9bXGdzBA8",
-  "keep_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
-  "keep_views": 111,
+  "keep": "TSpJASHsHsw",
+  "keep_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "keep_views": 138,
   "review": "nb6G6MwJbnc",
   "review_title": "Vật lí 11: Tụ điện #Shorts",
   "review_views": 9
@@ -9054,20 +9444,120 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
+  "review": "TSpJASHsHsw",
+  "review_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "review_views": 138
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "6KMjWqEYYu4",
+  "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
+  "keep_views": 389,
+  "review": "ToMQ0pTVTb0",
+  "review_title": "Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi #Shorts",
+  "review_views": 45
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "DN9GJJPqGZk",
+  "keep_title": "Vật lí 10: Ba định luật Newton: em làm được không? #Shorts",
+  "keep_views": 15,
+  "review": "JKsTZZkjgsE",
+  "review_title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
+  "review_views": 3
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "AU9JRXBYtE8",
+  "keep_title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
+  "keep_views": 42,
+  "review": "klqSFhYmrmI",
+  "review_title": "Vật lí 12: Máy phát điện và ứng dụng cảm ứng điện từ #Shorts",
+  "review_views": 4
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "AU9JRXBYtE8",
+  "keep_title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
+  "keep_views": 42,
+  "review": "F-_JVyYzcPU",
+  "review_title": "Vật lí 11: Lực tương tác giữa hai điện tích #Shorts",
+  "review_views": 34
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "GKBWL2ha8Ag",
+  "keep_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "keep_views": 883,
+  "review": "X3r4g3KkxIg",
+  "review_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "review_views": 237
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
   "review": "AI9bXGdzBA8",
   "review_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
-  "review_views": 111
+  "review_views": 113
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "GKBWL2ha8Ag",
+  "keep_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "keep_views": 883,
+  "review": "RPWIViR_xP4",
+  "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
+  "review_views": 11
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "59bG-bscf2k",
+  "keep_title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
+  "keep_views": 683,
+  "review": "nb6G6MwJbnc",
+  "review_title": "Vật lí 11: Tụ điện #Shorts",
+  "review_views": 9
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "AI9bXGdzBA8",
+  "keep_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
+  "keep_views": 113,
+  "review": "nb6G6MwJbnc",
+  "review_title": "Vật lí 11: Tụ điện #Shorts",
+  "review_views": 9
+ },
+ {
+  "similarity": 0.62,
+  "same_duration": true,
+  "keep": "SqnM0taPWnc",
+  "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
+  "keep_views": 1212,
+  "review": "AI9bXGdzBA8",
+  "review_title": "Vật lí 10: Ôn tập TX2 – Lớp 10 #Shorts",
+  "review_views": 113
  },
  {
   "similarity": 0.62,
   "same_duration": true,
   "keep": "sZd0Nr8Jxwg",
   "keep_title": "Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng #Shorts",
-  "keep_views": 97,
+  "keep_views": 104,
   "review": "W2inf-xW8k0",
   "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "review_views": 15
+  "review_views": 18
  },
  {
   "similarity": 0.62,
@@ -9084,7 +9574,7 @@
   "same_duration": true,
   "keep": "EocceTVZxwA",
   "keep_title": "Vật lí 11: Dòng điện không đổi và Nguồn điện #Shorts",
-  "keep_views": 1280,
+  "keep_views": 1282,
   "review": "nb6G6MwJbnc",
   "review_title": "Vật lí 11: Tụ điện #Shorts",
   "review_views": 9
@@ -9094,7 +9584,7 @@
   "same_duration": true,
   "keep": "SqnM0taPWnc",
   "keep_title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
-  "keep_views": 1211,
+  "keep_views": 1212,
   "review": "nb6G6MwJbnc",
   "review_title": "Vật lí 11: Tụ điện #Shorts",
   "review_views": 9
@@ -9104,17 +9594,17 @@
   "same_duration": true,
   "keep": "zb-TU0jYbos",
   "keep_title": "Moment lực và Cân bằng của vật rắn: em làm được không? #Shorts",
-  "keep_views": 1235,
+  "keep_views": 1236,
   "review": "kZvvynmxmY4",
   "review_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "review_views": 1212
+  "review_views": 1213
  },
  {
   "similarity": 0.62,
   "same_duration": true,
   "keep": "Qup4dw3FCDY",
   "keep_title": "Bài 10. thực hành đo tần số của sóng âm (2 tiết) | Vật lí 11 Chương 2",
-  "keep_views": 51,
+  "keep_views": 55,
   "review": "0LEWZ_vOLqA",
   "review_title": "Bài 2. cường độ trường hấp dẫn (1 tiết) | Vật lí 11",
   "review_views": 31
@@ -9132,9 +9622,69 @@
  {
   "similarity": 0.61,
   "same_duration": true,
+  "keep": "TSpJASHsHsw",
+  "keep_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "keep_views": 138,
+  "review": "W1Vwz3GgvTs",
+  "review_title": "Vật lí 12: Vật lí hạt nhân #Shorts",
+  "review_views": 39
+ },
+ {
+  "similarity": 0.61,
+  "same_duration": true,
+  "keep": "ToMQ0pTVTb0",
+  "keep_title": "Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi #Shorts",
+  "keep_views": 45,
+  "review": "JKsTZZkjgsE",
+  "review_title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
+  "review_views": 3
+ },
+ {
+  "similarity": 0.61,
+  "same_duration": true,
+  "keep": "ToMQ0pTVTb0",
+  "keep_title": "Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi #Shorts",
+  "keep_views": 45,
+  "review": "p7THgC-17_M",
+  "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
+  "review_views": 9
+ },
+ {
+  "similarity": 0.61,
+  "same_duration": true,
+  "keep": "CAEe1oXravY",
+  "keep_title": "Vật lí 12: Nhiệt độ và các thang nhiệt độ #Shorts",
+  "keep_views": 917,
+  "review": "RPWIViR_xP4",
+  "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
+  "review_views": 11
+ },
+ {
+  "similarity": 0.61,
+  "same_duration": true,
+  "keep": "AU9JRXBYtE8",
+  "keep_title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
+  "keep_views": 42,
+  "review": "RPWIViR_xP4",
+  "review_title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
+  "review_views": 11
+ },
+ {
+  "similarity": 0.61,
+  "same_duration": true,
+  "keep": "GKBWL2ha8Ag",
+  "keep_title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
+  "keep_views": 883,
+  "review": "VWu1EAHSpzI",
+  "review_title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
+  "review_views": 26
+ },
+ {
+  "similarity": 0.61,
+  "same_duration": true,
   "keep": "sZd0Nr8Jxwg",
   "keep_title": "Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng #Shorts",
-  "keep_views": 97,
+  "keep_views": 104,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -9144,7 +9694,7 @@
   "same_duration": true,
   "keep": "sZd0Nr8Jxwg",
   "keep_title": "Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng #Shorts",
-  "keep_views": 97,
+  "keep_views": 104,
   "review": "p7THgC-17_M",
   "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
   "review_views": 9
@@ -9154,7 +9704,7 @@
   "same_duration": true,
   "keep": "FqfbxEtk-NQ",
   "keep_title": "Vật lí 11: Bài 12. Giao thoa sóng #Shorts",
-  "keep_views": 896,
+  "keep_views": 917,
   "review": "nb6G6MwJbnc",
   "review_title": "Vật lí 11: Tụ điện #Shorts",
   "review_views": 9
@@ -9164,7 +9714,7 @@
   "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -9174,7 +9724,7 @@
   "same_duration": true,
   "keep": "0fld1umc1Tc",
   "keep_title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-  "keep_views": 1256,
+  "keep_views": 1258,
   "review": "OdBSUETR03I",
   "review_title": "Vật lí 12: Từ thông và Hiện tượng cảm ứng điện từ #Shorts",
   "review_views": 67
@@ -9194,7 +9744,7 @@
   "same_duration": true,
   "keep": "W2inf-xW8k0",
   "keep_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
-  "keep_views": 15,
+  "keep_views": 18,
   "review": "i6hTory0cU8",
   "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
   "review_views": 1
@@ -9214,7 +9764,7 @@
   "same_duration": true,
   "keep": "kZvvynmxmY4",
   "keep_title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-  "keep_views": 1212,
+  "keep_views": 1213,
   "review": "jfK2rgpVUk4",
   "review_title": "Vật lí 10: Động lượng và Chuyển động tròn: em làm được không? #Shorts",
   "review_views": 3
@@ -9234,7 +9784,7 @@
   "same_duration": true,
   "keep": "WNETKaHp27c",
   "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
-  "keep_views": 1202,
+  "keep_views": 1204,
   "review": "p7THgC-17_M",
   "review_title": "Vật lí 11: Thế năng điện và Điện thế #Shorts",
   "review_views": 9
@@ -9244,7 +9794,7 @@
   "same_duration": true,
   "keep": "COONgf1fjhg",
   "keep_title": "Bài 2. lưỡng tính sóng hạt (2 tiết) | Vật lí 12",
-  "keep_views": 17,
+  "keep_views": 18,
   "review": "f6kKDp2LHII",
   "review_title": "Bài 5. tốc độ và vận tốc (2 tiết) | Vật lí 10",
   "review_views": 7
@@ -9254,37 +9804,77 @@
   "same_duration": true,
   "keep": "2gCLc7i4dV0",
   "keep_title": "Bài 3. giới thiệu các ứng dụng của vật lí trong một số ngành nghề (1 tiết) | Vật lí 10",
-  "keep_views": 64,
+  "keep_views": 68,
   "review": "RRP-EeQbCiE",
   "review_title": "Bài 3. thế hấp dẫn và thế năng hấp dẫn (1 tiết) | Vật lí 11",
-  "review_views": 36
+  "review_views": 39
+ },
+ {
+  "similarity": 0.6,
+  "same_duration": true,
+  "keep": "TSpJASHsHsw",
+  "keep_title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+  "keep_views": 138,
+  "review": "W2inf-xW8k0",
+  "review_title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
+  "review_views": 18
+ },
+ {
+  "similarity": 0.6,
+  "same_duration": true,
+  "keep": "X3r4g3KkxIg",
+  "keep_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "keep_views": 237,
+  "review": "JKsTZZkjgsE",
+  "review_title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
+  "review_views": 3
+ },
+ {
+  "similarity": 0.6,
+  "same_duration": true,
+  "keep": "WNETKaHp27c",
+  "keep_title": "Vật lí 10: Chuyển động ném ngang: em làm được không? #Shorts",
+  "keep_views": 1204,
+  "review": "X3r4g3KkxIg",
+  "review_title": "Vật lí 11: Dao động điều hòa #Shorts",
+  "review_views": 237
+ },
+ {
+  "similarity": 0.6,
+  "same_duration": true,
+  "keep": "-tr90PsrP9o",
+  "keep_title": "Chuyên đề bài tập Vật lí 10: Chuyển động biến đổi và Sự rơi tự do",
+  "keep_views": 1,
+  "review": "LDRW9gEoGus",
+  "review_title": "Chuyên đề bài tập Vật lí 10: Moment lực và Cân bằng của vật rắn",
+  "review_views": 0
  },
  {
   "similarity": 0.6,
   "same_duration": true,
   "keep": "sZd0Nr8Jxwg",
   "keep_title": "Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng #Shorts",
-  "keep_views": 97,
+  "keep_views": 104,
   "review": "F-_JVyYzcPU",
   "review_title": "Vật lí 11: Lực tương tác giữa hai điện tích #Shorts",
-  "review_views": 32
+  "review_views": 34
  },
  {
   "similarity": 0.6,
   "same_duration": true,
   "keep": "hKnqYyLaodU",
   "keep_title": "Vật lí 12: Bài 13. Bài tập về khí lí tưởng #Shorts",
-  "keep_views": 79,
+  "keep_views": 83,
   "review": "3CS95c_RPPA",
   "review_title": "Vật lí 11: Bài 11. Sóng điện từ #Shorts",
-  "review_views": 47
+  "review_views": 50
  },
  {
   "similarity": 0.6,
   "same_duration": true,
   "keep": "6KMjWqEYYu4",
   "keep_title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
-  "keep_views": 388,
+  "keep_views": 389,
   "review": "i6hTory0cU8",
   "review_title": "Vật lí 11: Năng lượng điện và Đo suất điện động #Shorts",
   "review_views": 1

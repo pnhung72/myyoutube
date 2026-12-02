@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-01T09:15:47+00:00",
+ "updated": "2026-12-02T15:56:45+00:00",
  "median_views": 23,
- "comment_rate_pct": 0.065,
- "like_rate_pct": 0.41,
+ "comment_rate_pct": 0.063,
+ "like_rate_pct": 0.42,
  "top": [
   {
    "id": "PbD-CwaZtRI",
    "title": "Tổng bí thư họp ban phòng chống tham nhũng",
-   "views": 51841
+   "views": 51842
   },
   {
    "id": "n1cThlKzYC8",
@@ -22,12 +22,12 @@
   {
    "id": "EocceTVZxwA",
    "title": "Vật lí 11: Dòng điện không đổi và Nguồn điện #Shorts",
-   "views": 1280
+   "views": 1282
   },
   {
    "id": "0fld1umc1Tc",
    "title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-   "views": 1256
+   "views": 1258
   }
  ],
  "weak": [
@@ -89,46 +89,46 @@
    "avg_views": 487
   },
   {
+   "topic": "Vật lí 10",
+   "videos": 53,
+   "avg_views": 129
+  },
+  {
    "topic": "khac",
    "videos": 53,
    "avg_views": 126
   },
   {
-   "topic": "Vật lí 10",
-   "videos": 49,
-   "avg_views": 117
-  },
-  {
    "topic": "Vật lí 11",
-   "videos": 48,
-   "avg_views": 97
+   "videos": 50,
+   "avg_views": 105
   },
   {
    "topic": "Ôn tập",
-   "videos": 11,
-   "avg_views": 78
+   "videos": 15,
+   "avg_views": 88
   },
   {
    "topic": "Nhạc sáng tác",
    "videos": 1,
-   "avg_views": 70
+   "avg_views": 72
   },
   {
    "topic": "Vật lí 12",
-   "videos": 26,
-   "avg_views": 37
+   "videos": 38,
+   "avg_views": 53
   },
   {
    "topic": "Thực hành",
-   "videos": 14,
-   "avg_views": 33
+   "videos": 16,
+   "avg_views": 31
   }
  ],
  "weekdays": [
   {
    "day": "Thứ 6",
    "videos": 29,
-   "avg_views": 1868
+   "avg_views": 1869
   },
   {
    "day": "Thứ 7",
@@ -143,7 +143,12 @@
   {
    "day": "Chủ nhật",
    "videos": 79,
-   "avg_views": 122
+   "avg_views": 127
+  },
+  {
+   "day": "Thứ 3",
+   "videos": 63,
+   "avg_views": 87
   },
   {
    "day": "Thứ 2",
@@ -151,14 +156,9 @@
    "avg_views": 82
   },
   {
-   "day": "Thứ 3",
-   "videos": 51,
-   "avg_views": 65
-  },
-  {
    "day": "Thứ 4",
-   "videos": 33,
-   "avg_views": 63
+   "videos": 39,
+   "avg_views": 58
   }
  ],
  "tips": [
