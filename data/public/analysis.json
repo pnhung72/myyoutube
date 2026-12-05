@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-03T20:25:49+00:00",
- "median_views": 23.5,
+ "updated": "2026-12-05T02:15:08+00:00",
+ "median_views": 24,
  "comment_rate_pct": 0.062,
- "like_rate_pct": 0.42,
+ "like_rate_pct": 0.43,
  "top": [
   {
    "id": "PbD-CwaZtRI",
@@ -27,7 +27,7 @@
   {
    "id": "0fld1umc1Tc",
    "title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-   "views": 1258
+   "views": 1260
   }
  ],
  "weak": [
@@ -91,7 +91,7 @@
   {
    "topic": "Vật lí 10",
    "videos": 53,
-   "avg_views": 133
+   "avg_views": 134
   },
   {
    "topic": "khac",
@@ -100,13 +100,13 @@
   },
   {
    "topic": "Vật lí 11",
-   "videos": 51,
+   "videos": 52,
    "avg_views": 105
   },
   {
    "topic": "Ôn tập",
-   "videos": 16,
-   "avg_views": 85
+   "videos": 17,
+   "avg_views": 87
   },
   {
    "topic": "Nhạc sáng tác",
@@ -121,14 +121,14 @@
   {
    "topic": "Thực hành",
    "videos": 16,
-   "avg_views": 33
+   "avg_views": 34
   }
  ],
  "weekdays": [
   {
    "day": "Thứ 6",
-   "videos": 29,
-   "avg_views": 1869
+   "videos": 31,
+   "avg_views": 1752
   },
   {
    "day": "Thứ 7",
@@ -137,13 +137,13 @@
   },
   {
    "day": "Thứ 5",
-   "videos": 43,
-   "avg_views": 138
+   "videos": 42,
+   "avg_views": 141
   },
   {
    "day": "Chủ nhật",
    "videos": 79,
-   "avg_views": 127
+   "avg_views": 128
   },
   {
    "day": "Thứ 3",
@@ -158,7 +158,7 @@
   {
    "day": "Thứ 4",
    "videos": 39,
-   "avg_views": 58
+   "avg_views": 59
   }
  ],
  "tips": [

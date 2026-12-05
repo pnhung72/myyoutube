@@ -1,8 +1,12 @@
 {
- "updated": "2026-12-03T20:25:49+00:00",
- "blog_items": 131,
+ "updated": "2026-12-05T02:15:08+00:00",
+ "blog_items": 132,
  "with_video": 15,
  "without_video": [
+  {
+   "title": "Thống kê tự học ",
+   "url": "https://thayhungp.blogspot.com/2026/12/thong-ke-tu-hoc.html"
+  },
   {
    "title": "Ôn tập ",
    "url": "https://thayhungp.blogspot.com/2026/11/on-tap.html"
@@ -198,10 +202,6 @@
   {
    "title": "Lịch báo giảng ",
    "url": "https://thayhungp.blogspot.com/2025/02/lich-bao-giang.html"
-  },
-  {
-   "title": "Thời khóa biểu chính khóa ",
-   "url": "https://thayhungp.blogspot.com/2025/01/thoi-khoa-bieu-chinh-khoa.html"
   }
  ],
  "missing_cta": [
@@ -290,21 +290,21 @@
   {
    "title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
    "url": "https://www.youtube.com/watch?v=0fld1umc1Tc",
-   "views": 1258
+   "views": 1260
   },
   {
    "title": "Moment lực và Cân bằng của vật rắn: em làm được không? #Shorts",
    "url": "https://www.youtube.com/watch?v=zb-TU0jYbos",
-   "views": 1236
-  },
-  {
-   "title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
-   "url": "https://www.youtube.com/watch?v=kZvvynmxmY4",
-   "views": 1214
+   "views": 1238
   },
   {
    "title": "Vật lí 11: Sóng dừng: em làm được không? #Shorts",
    "url": "https://www.youtube.com/watch?v=SqnM0taPWnc",
+   "views": 1220
+  },
+  {
+   "title": "Vật lí 10: Tổng hợp và phân tích lực. Cân bằng lực: em làm được không? #Shorts",
+   "url": "https://www.youtube.com/watch?v=kZvvynmxmY4",
    "views": 1214
   },
   {
@@ -315,17 +315,17 @@
   {
    "title": "Khoan làm vòi cho chum mắm",
    "url": "https://www.youtube.com/watch?v=oOJwY5BIpNU",
-   "views": 1139
+   "views": 1140
   },
   {
    "title": "Vật lí 10: Chuyển động biến đổi và Sự rơi tự do #Shorts",
    "url": "https://www.youtube.com/watch?v=GKBWL2ha8Ag",
-   "views": 1045
+   "views": 1047
   },
   {
    "title": "Vật lí 12: Nhiệt độ và các thang nhiệt độ #Shorts",
    "url": "https://www.youtube.com/watch?v=CAEe1oXravY",
-   "views": 1026
+   "views": 1013
   },
   {
    "title": "Vật lí 11: Bài 12. Giao thoa sóng #Shorts",
@@ -335,7 +335,7 @@
   {
    "title": "Vật lí 11: Ôn tập TX2 – Lớp 11 #Shorts",
    "url": "https://www.youtube.com/watch?v=59bG-bscf2k",
-   "views": 683
+   "views": 685
   },
   {
    "title": "ngày 28 tháng 4, 2026",
@@ -395,7 +395,7 @@
   {
    "title": "Vật lí 12: Điện từ trường và Sóng điện từ #Shorts",
    "url": "https://www.youtube.com/watch?v=6KMjWqEYYu4",
-   "views": 390
+   "views": 391
   },
   {
    "title": "ngày 20 tháng 3, 2024",
@@ -420,7 +420,7 @@
   {
    "title": "Vật lí 11: Dao động điều hòa #Shorts",
    "url": "https://www.youtube.com/watch?v=X3r4g3KkxIg",
-   "views": 320
+   "views": 318
   },
   {
    "title": "Mắm nhỉ cá cơm than truyền thống - loại 1",
@@ -460,7 +460,7 @@
   {
    "title": "Ôn tập TX2 – Lớp 10 | Vật lí 10",
    "url": "https://www.youtube.com/watch?v=zNFYGm_sirQ",
-   "views": 214
+   "views": 215
   },
   {
    "title": "Hà chả cá",
@@ -518,14 +518,14 @@
    "views": 156
   },
   {
-   "title": "Bài 10. thực hành: đo tần số của sóng âm (2 tiết) | Vật lí 11",
-   "url": "https://www.youtube.com/watch?v=6kdF7aeNVEI",
+   "title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
+   "url": "https://www.youtube.com/watch?v=TSpJASHsHsw",
    "views": 144
   },
   {
-   "title": "Vật lí 10: Ôn tập CK1 – Lớp 10 #Shorts",
-   "url": "https://www.youtube.com/watch?v=TSpJASHsHsw",
-   "views": 141
+   "title": "Bài 10. thực hành: đo tần số của sóng âm (2 tiết) | Vật lí 11",
+   "url": "https://www.youtube.com/watch?v=6kdF7aeNVEI",
+   "views": 144
   },
   {
    "title": "Chả cá chiên",
@@ -558,14 +558,14 @@
    "views": 125
   },
   {
+   "title": "Vật lí 12: Bài 12. Áp suất khí theo mô hình động học phân tử. quan hệ giữa động năng phân #Shorts",
+   "url": "https://www.youtube.com/watch?v=v0fwvZpmyMU",
+   "views": 122
+  },
+  {
    "title": "ngày 2 tháng 6, 2023",
    "url": "https://www.youtube.com/watch?v=qWAEPMp8118",
    "views": 120
-  },
-  {
-   "title": "Vật lí 12: Bài 12. Áp suất khí theo mô hình động học phân tử. quan hệ giữa động năng phân #Shorts",
-   "url": "https://www.youtube.com/watch?v=v0fwvZpmyMU",
-   "views": 119
   },
   {
    "title": "Mua cá làm chả",
@@ -588,19 +588,19 @@
    "views": 112
   },
   {
-   "title": "Nước mắm cốt cá cơm truyền thống",
-   "url": "https://www.youtube.com/watch?v=4t2V9QryIu0",
-   "views": 109
-  },
-  {
    "title": "Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng #Shorts",
    "url": "https://www.youtube.com/watch?v=sZd0Nr8Jxwg",
-   "views": 107
+   "views": 111
   },
   {
    "title": "Bài 4. biến điệu (1 tiết) | Vật lí 11",
    "url": "https://www.youtube.com/watch?v=N9unm8ua2gU",
-   "views": 105
+   "views": 111
+  },
+  {
+   "title": "Nước mắm cốt cá cơm truyền thống",
+   "url": "https://www.youtube.com/watch?v=4t2V9QryIu0",
+   "views": 109
   },
   {
    "title": "Mắm moi đặc",
@@ -628,11 +628,6 @@
    "views": 86
   },
   {
-   "title": "Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi #Shorts",
-   "url": "https://www.youtube.com/watch?v=ToMQ0pTVTb0",
-   "views": 81
-  },
-  {
    "title": "ngày 27 tháng 8, 2024",
    "url": "https://www.youtube.com/watch?v=JH-kVGKvb9w",
    "views": 81
@@ -641,6 +636,21 @@
    "title": "Nước mắm cá cơm ủ 30 tháng",
    "url": "https://www.youtube.com/watch?v=73Flr1t4Bk0",
    "views": 81
+  },
+  {
+   "title": "Vật lí 12: Nhiệt dung, Nhiệt nóng chảy và Nhiệt hóa hơi #Shorts",
+   "url": "https://www.youtube.com/watch?v=ToMQ0pTVTb0",
+   "views": 80
+  },
+  {
+   "title": "Vật lí 11: Ôn tập CK1 – Lớp 11 #Shorts",
+   "url": "https://www.youtube.com/watch?v=3KGYmLFslvE",
+   "views": 75
+  },
+  {
+   "title": "Bài 5. tia x (1 tiết) | Vật lí 12",
+   "url": "https://www.youtube.com/watch?v=wRX0i0UmOVU",
+   "views": 75
   },
   {
    "title": "Dang mắm",
@@ -653,11 +663,6 @@
    "views": 74
   },
   {
-   "title": "Bài 5. tia x (1 tiết) | Vật lí 12",
-   "url": "https://www.youtube.com/watch?v=wRX0i0UmOVU",
-   "views": 71
-  },
-  {
    "title": "IMG 1397",
    "url": "https://www.youtube.com/watch?v=RFOSWYQwB2I",
    "views": 71
@@ -668,24 +673,24 @@
    "views": 70
   },
   {
+   "title": "Vật lí 12: Từ thông và Hiện tượng cảm ứng điện từ #Shorts",
+   "url": "https://www.youtube.com/watch?v=OdBSUETR03I",
+   "views": 69
+  },
+  {
    "title": "Bài 3. giới thiệu các ứng dụng của vật lí trong một số ngành nghề (1 tiết) | Vật lí 10",
    "url": "https://www.youtube.com/watch?v=2gCLc7i4dV0",
    "views": 69
   },
   {
-   "title": "Vật lí 12: Từ thông và Hiện tượng cảm ứng điện từ #Shorts",
-   "url": "https://www.youtube.com/watch?v=OdBSUETR03I",
-   "views": 67
-  },
-  {
    "title": "Ôn tập TX2 – Lớp 11 | Vật lí 11",
    "url": "https://www.youtube.com/watch?v=fuVAOPAmWtc",
-   "views": 65
+   "views": 66
   },
   {
    "title": "Nhớ tháng ba- Sáng tác:Phan Ngọc Hùng",
    "url": "https://www.youtube.com/watch?v=z82xpDkv-3Q",
-   "views": 65
+   "views": 66
   },
   {
    "title": "Mắm cốt nhỉ cá cơm YaTrang sản phẩm sạch chất lượng cao giá cả bình dân",
@@ -713,19 +718,14 @@
    "views": 61
   },
   {
-   "title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
-   "url": "https://www.youtube.com/watch?v=AU9JRXBYtE8",
+   "title": "Bài 11. thực hành: đo gia tốc rơi tự do (2 tiết) | Vật lí 10 Chương 2",
+   "url": "https://www.youtube.com/watch?v=5suSeGROeFs",
    "views": 60
   },
   {
    "title": "Muối cá cơm",
    "url": "https://www.youtube.com/watch?v=AgR70oeM77c",
    "views": 60
-  },
-  {
-   "title": "Bài 11. thực hành: đo gia tốc rơi tự do (2 tiết) | Vật lí 10 Chương 2",
-   "url": "https://www.youtube.com/watch?v=5suSeGROeFs",
-   "views": 59
   },
   {
    "title": "Bài 9. sóng ngang. sóng dọc. sự truyền năng lượng của sóng cơ (2 tiết) | Vật lí 11",
@@ -745,7 +745,7 @@
   {
    "title": "Bài 10. thực hành đo tần số của sóng âm (2 tiết) | Vật lí 11 Chương 2",
    "url": "https://www.youtube.com/watch?v=Qup4dw3FCDY",
-   "views": 56
+   "views": 57
   },
   {
    "title": "Ngọc biển autosave",
@@ -756,6 +756,16 @@
    "title": "Bài 12. chuyển động ném (2 tiết) | Vật lí 10 Chương 2",
    "url": "https://www.youtube.com/watch?v=FsdkJT5cHUc",
    "views": 54
+  },
+  {
+   "title": "Vật lí 12: Cấu trúc của chất và sự chuyển thể #Shorts",
+   "url": "https://www.youtube.com/watch?v=AU9JRXBYtE8",
+   "views": 52
+  },
+  {
+   "title": "Vật lí 11: Bài 11. Sóng điện từ #Shorts",
+   "url": "https://www.youtube.com/watch?v=3CS95c_RPPA",
+   "views": 52
   },
   {
    "title": "Bài 11. thực hành: đo gia tốc rơi tự do (1 tiết) | Vật lí 10",
@@ -771,11 +781,6 @@
    "title": "😆 Đóng nút và dán nhãn",
    "url": "https://www.youtube.com/watch?v=RwD5j4REhZA",
    "views": 52
-  },
-  {
-   "title": "Vật lí 11: Bài 11. Sóng điện từ #Shorts",
-   "url": "https://www.youtube.com/watch?v=3CS95c_RPPA",
-   "views": 51
   },
   {
    "title": "Hướng dẫn mua nước mắm",
@@ -823,19 +828,19 @@
    "views": 44
   },
   {
+   "title": "Bài 5. tia x (1 tiết) | Vật lí 12",
+   "url": "https://www.youtube.com/watch?v=SHyTUUytG90",
+   "views": 43
+  },
+  {
    "title": "Muối cá cơm",
    "url": "https://www.youtube.com/watch?v=zl5Ff1cdWz4",
    "views": 43
   },
   {
-   "title": "Bài 5. tia x (1 tiết) | Vật lí 12",
-   "url": "https://www.youtube.com/watch?v=SHyTUUytG90",
-   "views": 42
-  },
-  {
    "title": "Bài 3. thế hấp dẫn và thế năng hấp dẫn (1 tiết) | Vật lí 11",
    "url": "https://www.youtube.com/watch?v=RRP-EeQbCiE",
-   "views": 42
+   "views": 41
   },
   {
    "title": "ngày 8 tháng 5, 2024",
@@ -1013,6 +1018,16 @@
    "views": 28
   },
   {
+   "title": "Vật lí 10: Bài 14. Định luật 1 newton & bài 15. định luật 2 newton #Shorts",
+   "url": "https://www.youtube.com/watch?v=Z5GhMW1i_S8",
+   "views": 27
+  },
+  {
+   "title": "Giới thiệu kênh",
+   "url": "https://www.youtube.com/watch?v=xod7KiI9S98",
+   "views": 27
+  },
+  {
    "title": "Yatrang mắm nhỉ cá cơm sàn TikTok",
    "url": "https://www.youtube.com/watch?v=3dKSWOX0EiE",
    "views": 27
@@ -1021,11 +1036,6 @@
    "title": "Tính giá cho mắm cốt nhỉ cả cơm 500ml",
    "url": "https://www.youtube.com/watch?v=OsKTuvOqomM",
    "views": 27
-  },
-  {
-   "title": "Giới thiệu kênh",
-   "url": "https://www.youtube.com/watch?v=xod7KiI9S98",
-   "views": 26
   },
   {
    "title": "Vật lí 10: Khối lượng riêng và Áp suất chất lỏng: em làm được không? #Shorts",
@@ -1046,6 +1056,11 @@
    "title": "🔥 Mắm loại 1 15N chỉ 60000₫/l",
    "url": "https://www.youtube.com/watch?v=hKBzeYA6jhQ",
    "views": 26
+  },
+  {
+   "title": "Ôn tập CK1 – Lớp 10 | Vật lí 10",
+   "url": "https://www.youtube.com/watch?v=T5cuaMhptDU",
+   "views": 25
   },
   {
    "title": "Hiệu ứng quang điện và năng lượng photon",
@@ -1086,11 +1101,6 @@
    "title": "Chúc mừng năm mới",
    "url": "https://www.youtube.com/watch?v=hXZzyoVMfbY",
    "views": 24
-  },
-  {
-   "title": "Vật lí 10: Bài 14. Định luật 1 newton & bài 15. định luật 2 newton #Shorts",
-   "url": "https://www.youtube.com/watch?v=Z5GhMW1i_S8",
-   "views": 23
   },
   {
    "title": "Nước mắm 2 tuần",
@@ -1138,6 +1148,11 @@
    "views": 21
   },
   {
+   "title": "Bài 13. Bài tập về khí lí tưởng (2 tiết) | Vật lí 12 Chương 2 Kết nối tri thức",
+   "url": "https://www.youtube.com/watch?v=wgZ887jzmvU",
+   "views": 20
+  },
+  {
    "title": "Huyền thoại Linh Sơn -Sáng tác:Phan Ngọc Hùng",
    "url": "https://www.youtube.com/watch?v=qBA-gqctOu0",
    "views": 20
@@ -1176,11 +1191,6 @@
    "title": "Cách nhận biết mắm truyền thống",
    "url": "https://www.youtube.com/watch?v=RipKkaj04DQ",
    "views": 20
-  },
-  {
-   "title": "Bài 13. Bài tập về khí lí tưởng (2 tiết) | Vật lí 12 Chương 2 Kết nối tri thức",
-   "url": "https://www.youtube.com/watch?v=wgZ887jzmvU",
-   "views": 19
   },
   {
    "title": "Vật lí 10: Trọng lực và lực căng: em làm được không? #Shorts",
@@ -1273,6 +1283,11 @@
    "views": 14
   },
   {
+   "title": "Bài 2. giới thiệu các lĩnh vực nghiên cứu trong vật lí học (4 tiết) | Vật lí 10",
+   "url": "https://www.youtube.com/watch?v=w9s4ZILy7eM",
+   "views": 14
+  },
+  {
    "title": "ngày 18 tháng 12, 2023",
    "url": "https://www.youtube.com/watch?v=YQbSr2w4zy4",
    "views": 14
@@ -1283,18 +1298,13 @@
    "views": 14
   },
   {
-   "title": "Ôn tập CK1 – Lớp 10 | Vật lí 10",
-   "url": "https://www.youtube.com/watch?v=T5cuaMhptDU",
+   "title": "Ôn tập CK1 – Lớp 11 | Vật lí 11",
+   "url": "https://www.youtube.com/watch?v=6stW_pXSfZk",
    "views": 13
   },
   {
    "title": "Bài 9. định luật boyle (3 tiết) | Vật lí 12 Chương 2",
    "url": "https://www.youtube.com/watch?v=gBMrjJUxAyY",
-   "views": 13
-  },
-  {
-   "title": "Bài 2. giới thiệu các lĩnh vực nghiên cứu trong vật lí học (4 tiết) | Vật lí 10",
-   "url": "https://www.youtube.com/watch?v=w9s4ZILy7eM",
    "views": 13
   },
   {
@@ -1328,6 +1338,11 @@
    "views": 12
   },
   {
+   "title": "Bài 12. Áp suất khí theo mô hình động học phân tử. | Vật lí 12 Chương 2 Kết nối tri thức",
+   "url": "https://www.youtube.com/watch?v=yrloG6SadsU",
+   "views": 11
+  },
+  {
    "title": "Vật lí 10: Biến dạng của vật rắn #Shorts",
    "url": "https://www.youtube.com/watch?v=RPWIViR_xP4",
    "views": 11
@@ -1351,11 +1366,6 @@
    "title": "72C73DD7 1E1E 4EDF 8557 ABD3D55C2F8E",
    "url": "https://www.youtube.com/watch?v=pZ595EnXFtw",
    "views": 11
-  },
-  {
-   "title": "Bài 12. Áp suất khí theo mô hình động học phân tử. | Vật lí 12 Chương 2 Kết nối tri thức",
-   "url": "https://www.youtube.com/watch?v=yrloG6SadsU",
-   "views": 10
   },
   {
    "title": "Bài 13. Tổng hợp và phân tích lực. cân bằng lực (2 tiết) | Vật lí 10 Chương 3 Kết nối tri thức",
@@ -1401,6 +1411,11 @@
    "title": "Nước mắm nhỉ cá cơm truyền thống yatrang",
    "url": "https://www.youtube.com/watch?v=YbC_JGIByFk",
    "views": 10
+  },
+  {
+   "title": "Bài 14. Định luật 1 newton & bài 15. định luật 2 newton (2 tiế | Vật lí 10 Chương 3 Kết nối tri thức",
+   "url": "https://www.youtube.com/watch?v=3IXgl3MxCbA",
+   "views": 9
   },
   {
    "title": "Vật lí 11: Tụ điện #Shorts",
@@ -1453,8 +1468,8 @@
    "views": 9
   },
   {
-   "title": "Bài 14. Định luật 1 newton & bài 15. định luật 2 newton (2 tiế | Vật lí 10 Chương 3 Kết nối tri thức",
-   "url": "https://www.youtube.com/watch?v=3IXgl3MxCbA",
+   "title": "Chuyên đề bài tập Vật lí 11: Sóng điện từ",
+   "url": "https://www.youtube.com/watch?v=mwU0GpTEjGU",
    "views": 8
   },
   {
@@ -1480,11 +1495,6 @@
   {
    "title": "Vật lí 12: Nội năng và Định luật I Nhiệt động lực học #Shorts",
    "url": "https://www.youtube.com/watch?v=JKsTZZkjgsE",
-   "views": 7
-  },
-  {
-   "title": "Chuyên đề bài tập Vật lí 11: Sóng điện từ",
-   "url": "https://www.youtube.com/watch?v=mwU0GpTEjGU",
    "views": 7
   },
   {
@@ -1533,6 +1543,11 @@
    "views": 6
   },
   {
+   "title": "Bài 1. sơ lược về sự phát triển của vật lí học (2 tiết) | Vật lí 10",
+   "url": "https://www.youtube.com/watch?v=CPvK_F5pHVg",
+   "views": 6
+  },
+  {
    "title": "Bài 3. quang phổ vạch của nguyên tử (3 tiết) | Vật lí 12",
    "url": "https://www.youtube.com/watch?v=yVej0RBogQ4",
    "views": 6
@@ -1548,6 +1563,11 @@
    "views": 6
   },
   {
+   "title": "Chuyên đề bài tập Vật lí 11: Sóng dừng",
+   "url": "https://www.youtube.com/watch?v=hVu1Y33ADX8",
+   "views": 5
+  },
+  {
    "title": "Chuyên đề bài tập Vật lí 11: Dao động tắt dần, cưỡng bức, cộng hưởng",
    "url": "https://www.youtube.com/watch?v=IZ8-1ZuQxKU",
    "views": 5
@@ -1560,11 +1580,6 @@
   {
    "title": "Chuyên đề bài tập Vật lí 11: Mô tả dao động",
    "url": "https://www.youtube.com/watch?v=s5zGjD1OARI",
-   "views": 5
-  },
-  {
-   "title": "Bài 1. sơ lược về sự phát triển của vật lí học (2 tiết) | Vật lí 10",
-   "url": "https://www.youtube.com/watch?v=CPvK_F5pHVg",
    "views": 5
   },
   {
@@ -1618,13 +1633,18 @@
    "views": 4
   },
   {
+   "title": "Chuyên đề bài tập Vật lí 11: Thế năng điện và Điện thế",
+   "url": "https://www.youtube.com/watch?v=SysnQOcxWng",
+   "views": 4
+  },
+  {
    "title": "Vật lí 11: Điện trường và Điện trường đều: em làm được không? #Shorts",
    "url": "https://www.youtube.com/watch?v=cQaJVjPJCNs",
    "views": 4
   },
   {
-   "title": "Chuyên đề bài tập Vật lí 11: Sóng dừng",
-   "url": "https://www.youtube.com/watch?v=hVu1Y33ADX8",
+   "title": "Chuyên đề bài tập Vật lí 11: Điện trường và Điện trường đều",
+   "url": "https://www.youtube.com/watch?v=gqxvDGdvfTc",
    "views": 4
   },
   {
@@ -1646,6 +1666,11 @@
    "title": "Kiểm tra và nhận biết nước mắm truyền thống",
    "url": "https://www.youtube.com/watch?v=XUzKTAJAJGc",
    "views": 4
+  },
+  {
+   "title": "Chuyên đề bài tập Vật lí 10: Chuyển động biến đổi và Sự rơi tự do",
+   "url": "https://www.youtube.com/watch?v=-tr90PsrP9o",
+   "views": 3
   },
   {
    "title": "Chuyên đề bài tập Vật lí 11: Dòng điện không đổi và Nguồn điện",
@@ -1675,11 +1700,6 @@
   {
    "title": "Chuyên đề bài tập Vật lí 10: Năng lượng và Công cơ học",
    "url": "https://www.youtube.com/watch?v=lbYP_qYBAaI",
-   "views": 3
-  },
-  {
-   "title": "Chuyên đề bài tập Vật lí 11: Điện trường và Điện trường đều",
-   "url": "https://www.youtube.com/watch?v=gqxvDGdvfTc",
    "views": 3
   },
   {
@@ -1728,18 +1748,8 @@
    "views": 2
   },
   {
-   "title": "Chuyên đề bài tập Vật lí 10: Chuyển động biến đổi và Sự rơi tự do",
-   "url": "https://www.youtube.com/watch?v=-tr90PsrP9o",
-   "views": 2
-  },
-  {
    "title": "Chuyên đề bài tập Vật lí 11: Sóng cơ: Giao thoa và Sóng dừng",
    "url": "https://www.youtube.com/watch?v=OGQ3G9Q2tn4",
-   "views": 2
-  },
-  {
-   "title": "Chuyên đề bài tập Vật lí 11: Thế năng điện và Điện thế",
-   "url": "https://www.youtube.com/watch?v=SysnQOcxWng",
    "views": 2
   },
   {
@@ -1793,11 +1803,6 @@
    "views": 1
   },
   {
-   "title": "Chuyên đề bài tập Vật lí 12: Nội năng và Định luật I Nhiệt động lực học",
-   "url": "https://www.youtube.com/watch?v=s04BVl_3y9M",
-   "views": 1
-  },
-  {
    "title": "Chuyên đề bài tập Vật lí 12: Điện từ trường và Sóng điện từ",
    "url": "https://www.youtube.com/watch?v=LFW-xN5HH9g",
    "views": 1
@@ -1828,11 +1833,6 @@
    "views": 1
   },
   {
-   "title": "Vật lí 11: Ôn tập CK1 – Lớp 11 #Shorts",
-   "url": "https://www.youtube.com/watch?v=0NHdRhBdLZc",
-   "views": 0
-  },
-  {
    "title": "Chuyên đề bài tập Vật lí 12: Nhiệt độ và các thang nhiệt độ",
    "url": "https://www.youtube.com/watch?v=wz6NA6kUIao",
    "views": 0
@@ -1845,6 +1845,11 @@
   {
    "title": "Chuyên đề bài tập Vật lí 11: Dao động điều hòa",
    "url": "https://www.youtube.com/watch?v=n8UWG8rre8U",
+   "views": 0
+  },
+  {
+   "title": "Chuyên đề bài tập Vật lí 12: Nội năng và Định luật I Nhiệt động lực học",
+   "url": "https://www.youtube.com/watch?v=s04BVl_3y9M",
    "views": 0
   },
   {
