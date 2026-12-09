@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T06:39:13+00:00",
+ "updated": "2026-12-09T04:32:35+00:00",
  "median_views": 25,
- "comment_rate_pct": 0.061,
+ "comment_rate_pct": 0.06,
  "like_rate_pct": 0.43,
  "top": [
   {
@@ -22,7 +22,7 @@
   {
    "id": "EocceTVZxwA",
    "title": "Vật lí 11: Dòng điện không đổi và Nguồn điện #Shorts",
-   "views": 1284
+   "views": 1285
   },
   {
    "id": "0fld1umc1Tc",
@@ -91,7 +91,7 @@
   {
    "topic": "Vật lí 10",
    "videos": 55,
-   "avg_views": 138
+   "avg_views": 139
   },
   {
    "topic": "khac",
@@ -106,7 +106,12 @@
   {
    "topic": "Ôn tập",
    "videos": 17,
-   "avg_views": 91
+   "avg_views": 92
+  },
+  {
+   "topic": "Vật lí 12",
+   "videos": 40,
+   "avg_views": 79
   },
   {
    "topic": "Nhạc sáng tác",
@@ -114,14 +119,9 @@
    "avg_views": 75
   },
   {
-   "topic": "Vật lí 12",
-   "videos": 38,
-   "avg_views": 59
-  },
-  {
    "topic": "Thực hành",
    "videos": 16,
-   "avg_views": 36
+   "avg_views": 37
   }
  ],
  "weekdays": [
@@ -148,12 +148,12 @@
   {
    "day": "Thứ 2",
    "videos": 39,
-   "avg_views": 107
+   "avg_views": 109
   },
   {
    "day": "Thứ 3",
-   "videos": 64,
-   "avg_views": 94
+   "videos": 66,
+   "avg_views": 105
   },
   {
    "day": "Thứ 4",
@@ -165,7 +165,7 @@
   "Chủ đề hiệu quả nhất: 'Nước mắm YaTrang' (TB 487 lượt xem). Làm thêm video cùng chủ đề.",
   "Ngày đăng có TB lượt xem cao nhất: Thứ 6 (mẫu nhỏ, hãy thử nghiệm thêm).",
   "Tỉ lệ bình luận thấp: cuối video đặt 1 câu hỏi (vd: 'Bài hát nhắc bạn đến thầy cô nào?') và ghim bình luận.",
-  "59 video thấp hơn nửa mức trung vị sau 30 ngày: thử đổi thumbnail/tiêu đề, thêm vào playlist chủ đề.",
+  "58 video thấp hơn nửa mức trung vị sau 30 ngày: thử đổi thumbnail/tiêu đề, thêm vào playlist chủ đề.",
   "Mỗi video: vào bài hát trong 10 giây đầu, đặt từ khóa chính ở đầu tiêu đề, thêm thẻ + màn hình kết thúc."
  ]
 }
