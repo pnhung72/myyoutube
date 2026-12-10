@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:32:35+00:00",
+ "updated": "2026-12-10T08:43:24+00:00",
  "median_views": 25,
  "comment_rate_pct": 0.06,
  "like_rate_pct": 0.43,
@@ -7,7 +7,7 @@
   {
    "id": "PbD-CwaZtRI",
    "title": "Tổng bí thư họp ban phòng chống tham nhũng",
-   "views": 51842
+   "views": 51843
   },
   {
    "id": "n1cThlKzYC8",
@@ -91,7 +91,7 @@
   {
    "topic": "Vật lí 10",
    "videos": 55,
-   "avg_views": 139
+   "avg_views": 141
   },
   {
    "topic": "khac",
@@ -101,7 +101,7 @@
   {
    "topic": "Vật lí 11",
    "videos": 54,
-   "avg_views": 119
+   "avg_views": 120
   },
   {
    "topic": "Ôn tập",
@@ -128,7 +128,7 @@
   {
    "day": "Thứ 6",
    "videos": 31,
-   "avg_views": 1753
+   "avg_views": 1754
   },
   {
    "day": "Thứ 7",
@@ -148,12 +148,12 @@
   {
    "day": "Thứ 2",
    "videos": 39,
-   "avg_views": 109
+   "avg_views": 111
   },
   {
    "day": "Thứ 3",
    "videos": 66,
-   "avg_views": 105
+   "avg_views": 106
   },
   {
    "day": "Thứ 4",
