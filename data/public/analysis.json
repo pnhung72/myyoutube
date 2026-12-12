@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T09:59:08+00:00",
+ "updated": "2026-12-12T10:25:19+00:00",
  "median_views": 25,
- "comment_rate_pct": 0.065,
- "like_rate_pct": 0.43,
+ "comment_rate_pct": 0.063,
+ "like_rate_pct": 0.42,
  "top": [
   {
    "id": "PbD-CwaZtRI",
@@ -22,12 +22,12 @@
   {
    "id": "EocceTVZxwA",
    "title": "Vật lí 11: Dòng điện không đổi và Nguồn điện #Shorts",
-   "views": 1285
+   "views": 1286
   },
   {
    "id": "0fld1umc1Tc",
    "title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-   "views": 1261
+   "views": 1262
   }
  ],
  "weak": [
@@ -90,23 +90,23 @@
   },
   {
    "topic": "Vật lí 10",
-   "videos": 55,
-   "avg_views": 141
+   "videos": 59,
+   "avg_views": 164
+  },
+  {
+   "topic": "Vật lí 11",
+   "videos": 58,
+   "avg_views": 144
   },
   {
    "topic": "khac",
    "videos": 55,
-   "avg_views": 135
-  },
-  {
-   "topic": "Vật lí 11",
-   "videos": 54,
-   "avg_views": 120
+   "avg_views": 136
   },
   {
    "topic": "Ôn tập",
    "videos": 17,
-   "avg_views": 92
+   "avg_views": 93
   },
   {
    "topic": "Vật lí 12",
@@ -121,24 +121,24 @@
   {
    "topic": "Thực hành",
    "videos": 16,
-   "avg_views": 37
+   "avg_views": 38
   }
  ],
  "weekdays": [
   {
    "day": "Thứ 6",
-   "videos": 33,
-   "avg_views": 1666
+   "videos": 35,
+   "avg_views": 1595
   },
   {
    "day": "Thứ 7",
-   "videos": 39,
-   "avg_views": 142
+   "videos": 45,
+   "avg_views": 189
   },
   {
    "day": "Thứ 5",
    "videos": 44,
-   "avg_views": 139
+   "avg_views": 140
   },
   {
    "day": "Chủ nhật",
