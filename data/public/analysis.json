@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T08:54:05+00:00",
- "median_views": 25,
- "comment_rate_pct": 0.06,
+ "updated": "2026-12-15T14:54:32+00:00",
+ "median_views": 25.0,
+ "comment_rate_pct": 0.059,
  "like_rate_pct": 0.42,
  "top": [
   {
@@ -27,7 +27,7 @@
   {
    "id": "0fld1umc1Tc",
    "title": "Vật lí 10: Năng lượng và Công cơ học: em làm được không? #Shorts",
-   "views": 1262
+   "views": 1264
   }
  ],
  "weak": [
@@ -79,7 +79,7 @@
   {
    "id": "yVej0RBogQ4",
    "title": "Bài 3. quang phổ vạch của nguyên tử (3 tiết) | Vật lí 12",
-   "views": 8
+   "views": 10
   }
  ],
  "topics": [
@@ -91,32 +91,32 @@
   {
    "topic": "Vật lí 11",
    "videos": 64,
-   "avg_views": 173
+   "avg_views": 181
   },
   {
    "topic": "Vật lí 10",
-   "videos": 63,
-   "avg_views": 163
+   "videos": 64,
+   "avg_views": 161
   },
   {
    "topic": "khac",
    "videos": 56,
-   "avg_views": 139
+   "avg_views": 147
   },
   {
    "topic": "Ôn tập",
    "videos": 23,
-   "avg_views": 112
-  },
-  {
-   "topic": "Thực hành",
-   "videos": 18,
-   "avg_views": 85
+   "avg_views": 125
   },
   {
    "topic": "Vật lí 12",
    "videos": 47,
-   "avg_views": 79
+   "avg_views": 91
+  },
+  {
+   "topic": "Thực hành",
+   "videos": 18,
+   "avg_views": 90
   },
   {
    "topic": "Nhạc sáng tác",
@@ -128,17 +128,17 @@
   {
    "day": "Thứ 6",
    "videos": 35,
-   "avg_views": 1601
+   "avg_views": 1602
   },
   {
    "day": "Thứ 7",
    "videos": 45,
-   "avg_views": 196
+   "avg_views": 197
   },
   {
    "day": "Chủ nhật",
    "videos": 89,
-   "avg_views": 146
+   "avg_views": 152
   },
   {
    "day": "Thứ 5",
@@ -148,12 +148,12 @@
   {
    "day": "Thứ 2",
    "videos": 45,
-   "avg_views": 113
+   "avg_views": 136
   },
   {
    "day": "Thứ 3",
-   "videos": 66,
-   "avg_views": 107
+   "videos": 67,
+   "avg_views": 105
   },
   {
    "day": "Thứ 4",
