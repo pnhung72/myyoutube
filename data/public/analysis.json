@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T01:17:06+00:00",
- "median_views": 25,
+ "updated": "2026-12-17T23:20:35+00:00",
+ "median_views": 25.0,
  "comment_rate_pct": 0.059,
  "like_rate_pct": 0.42,
  "top": [
@@ -90,45 +90,45 @@
   },
   {
    "topic": "Vật lí 11",
-   "videos": 64,
-   "avg_views": 183
+   "videos": 65,
+   "avg_views": 165
   },
   {
    "topic": "Vật lí 10",
    "videos": 65,
-   "avg_views": 161
+   "avg_views": 162
   },
   {
    "topic": "khac",
-   "videos": 56,
-   "avg_views": 148
+   "videos": 57,
+   "avg_views": 145
   },
   {
    "topic": "Ôn tập",
    "videos": 23,
-   "avg_views": 130
+   "avg_views": 132
   },
   {
    "topic": "Vật lí 12",
-   "videos": 47,
-   "avg_views": 92
+   "videos": 48,
+   "avg_views": 90
   },
   {
    "topic": "Thực hành",
-   "videos": 18,
-   "avg_views": 92
+   "videos": 19,
+   "avg_views": 88
   },
   {
    "topic": "Nhạc sáng tác",
    "videos": 2,
-   "avg_views": 52
+   "avg_views": 54
   }
  ],
  "weekdays": [
   {
    "day": "Thứ 6",
    "videos": 35,
-   "avg_views": 1602
+   "avg_views": 1603
   },
   {
    "day": "Thứ 7",
@@ -137,18 +137,18 @@
   },
   {
    "day": "Chủ nhật",
-   "videos": 89,
-   "avg_views": 153
-  },
-  {
-   "day": "Thứ 5",
-   "videos": 44,
-   "avg_views": 140
+   "videos": 88,
+   "avg_views": 144
   },
   {
    "day": "Thứ 2",
    "videos": 45,
    "avg_views": 137
+  },
+  {
+   "day": "Thứ 5",
+   "videos": 48,
+   "avg_views": 129
   },
   {
    "day": "Thứ 3",
