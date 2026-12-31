@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T01:11:29+00:00",
- "median_views": 27,
+ "updated": "2026-12-31T00:53:13+00:00",
+ "median_views": 26.5,
  "comment_rate_pct": 0.057,
  "like_rate_pct": 0.42,
  "top": [
@@ -27,7 +27,7 @@
   {
    "id": "zb-TU0jYbos",
    "title": "Moment lực và Cân bằng của vật rắn: em làm được không? #Shorts",
-   "views": 1271
+   "views": 1277
   }
  ],
  "weak": [
@@ -95,8 +95,8 @@
   },
   {
    "topic": "Vật lí 10",
-   "videos": 66,
-   "avg_views": 167
+   "videos": 67,
+   "avg_views": 165
   },
   {
    "topic": "khac",
@@ -111,7 +111,7 @@
   {
    "topic": "Thực hành",
    "videos": 19,
-   "avg_views": 99
+   "avg_views": 100
   },
   {
    "topic": "Vật lí 12",
@@ -121,7 +121,7 @@
   {
    "topic": "Nhạc sáng tác",
    "videos": 2,
-   "avg_views": 55
+   "avg_views": 56
   }
  ],
  "weekdays": [
@@ -157,8 +157,8 @@
   },
   {
    "day": "Thứ 4",
-   "videos": 44,
-   "avg_views": 84
+   "videos": 45,
+   "avg_views": 83
   }
  ],
  "tips": [
